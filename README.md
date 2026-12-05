@@ -1,5 +1,9 @@
 # Who is taking Northwind's share? A competitive analysis of 1.3 million simulated deals
 
+> **[Open the live dashboard](https://devk-stack.github.io/Competitive-analysis-share-shift/dashboard.html)** · [Excel models](excel/) · [Tableau-ready extracts](tableau/) · [Charts](charts/)
+
+![Key chart](charts/01_share_trend.png)
+
 > **Simulated data:** all figures in this project are generated for demonstration and clearly do not describe a real organization.
 
 ## The answer
@@ -23,9 +27,7 @@
 ## How we got there
 1. Simulate 1.3M deals (vendor, region, segment, product, MWh, price); clean and 
 
-> **[Open the live dashboard](https://devk-stack.github.io/Competitive-analysis-share-shift/dashboard.html)** · [Excel models](excel/) · [Tableau-ready extracts](tableau/) · [Charts](charts/)
 
-![Key chart](charts/01_share_trend.png)dedupe in DuckDB SQL (`queries.sql`).
 2. Compute share, product-mix-adjusted price index and HHI by month; compare 2023-24 with the last 12 months.
 3. Estimate share elasticity to relative price with vendor fixed effects on pre-entry data.
 4. Size a price-response scenario in the exposed cells (half of the volume response assumed to be realised).
@@ -54,4 +56,3 @@
 pip install pandas numpy duckdb matplotlib plotly xlsxwriter
 python generate_data.py
 python analysis.py
-```
