@@ -1,0 +1,446 @@
+month,vendor,price_index
+2023-01,Apex Grid,1.0109
+2023-01,Brightcell,1.033
+2023-01,Cobalt,0.9273
+2023-01,Helio,1.083
+2023-01,Ironwood,1.0729
+2023-01,Meridian,0.9943
+2023-01,Northwind,0.9642
+2023-01,Tallgrass,0.9382
+2023-01,Zenith,1.0192
+2023-02,Apex Grid,1.025
+2023-02,Brightcell,0.993
+2023-02,Cobalt,0.8892
+2023-02,Helio,1.1293
+2023-02,Ironwood,0.9661
+2023-02,Meridian,0.953
+2023-02,Northwind,1.0426
+2023-02,Tallgrass,0.9711
+2023-02,Zenith,1.0127
+2023-03,Apex Grid,0.9644
+2023-03,Brightcell,1.0012
+2023-03,Cobalt,0.9896
+2023-03,Helio,1.0361
+2023-03,Ironwood,0.9677
+2023-03,Meridian,0.9658
+2023-03,Northwind,1.073
+2023-03,Tallgrass,0.935
+2023-03,Zenith,1.0095
+2023-04,Apex Grid,1.0363
+2023-04,Brightcell,1.0936
+2023-04,Cobalt,0.9849
+2023-04,Helio,1.0496
+2023-04,Ironwood,1.0289
+2023-04,Meridian,1.0332
+2023-04,Northwind,0.9189
+2023-04,Tallgrass,0.9393
+2023-04,Zenith,1.0359
+2023-05,Apex Grid,1.0498
+2023-05,Brightcell,0.9474
+2023-05,Cobalt,1.0565
+2023-05,Helio,1.1456
+2023-05,Ironwood,1.0477
+2023-05,Meridian,0.9253
+2023-05,Northwind,0.9511
+2023-05,Tallgrass,0.9202
+2023-05,Zenith,1.0515
+2023-06,Apex Grid,1.0322
+2023-06,Brightcell,0.9878
+2023-06,Cobalt,1.0032
+2023-06,Helio,1.119
+2023-06,Ironwood,1.0887
+2023-06,Meridian,0.9608
+2023-06,Northwind,0.9429
+2023-06,Tallgrass,1.0083
+2023-06,Zenith,0.921
+2023-07,Apex Grid,1.0475
+2023-07,Brightcell,1.0747
+2023-07,Cobalt,0.9065
+2023-07,Helio,1.1005
+2023-07,Ironwood,0.9984
+2023-07,Meridian,1.0027
+2023-07,Northwind,0.9379
+2023-07,Tallgrass,1.0331
+2023-07,Zenith,1.0019
+2023-08,Apex Grid,0.998
+2023-08,Brightcell,1.0427
+2023-08,Cobalt,0.9582
+2023-08,Helio,1.0797
+2023-08,Ironwood,1.0672
+2023-08,Meridian,0.9655
+2023-08,Northwind,0.9755
+2023-08,Tallgrass,0.9741
+2023-08,Zenith,0.9329
+2023-09,Apex Grid,1.0107
+2023-09,Brightcell,0.9915
+2023-09,Cobalt,0.975
+2023-09,Helio,1.0937
+2023-09,Ironwood,1.0414
+2023-09,Meridian,0.9201
+2023-09,Northwind,1.0249
+2023-09,Tallgrass,0.9009
+2023-09,Zenith,1.0289
+2023-10,Apex Grid,0.9019
+2023-10,Brightcell,1.0962
+2023-10,Cobalt,0.9993
+2023-10,Helio,1.0616
+2023-10,Ironwood,1.0689
+2023-10,Meridian,0.9902
+2023-10,Northwind,0.996
+2023-10,Tallgrass,0.9408
+2023-10,Zenith,0.9652
+2023-11,Apex Grid,0.9961
+2023-11,Brightcell,1.0173
+2023-11,Cobalt,0.9889
+2023-11,Helio,1.1475
+2023-11,Ironwood,1.039
+2023-11,Meridian,0.8709
+2023-11,Northwind,0.9801
+2023-11,Tallgrass,0.9851
+2023-11,Zenith,1.0212
+2023-12,Apex Grid,0.9857
+2023-12,Brightcell,1.0194
+2023-12,Cobalt,1.005
+2023-12,Helio,1.0068
+2023-12,Ironwood,1.1027
+2023-12,Meridian,1.029
+2023-12,Northwind,0.951
+2023-12,Tallgrass,1.0092
+2023-12,Zenith,0.9964
+2024-01,Apex Grid,0.9929
+2024-01,Brightcell,0.9865
+2024-01,Cobalt,1.0017
+2024-01,Helio,1.1246
+2024-01,Ironwood,1.0131
+2024-01,Meridian,1.0752
+2024-01,Northwind,0.9661
+2024-01,Tallgrass,0.9409
+2024-01,Zenith,0.9226
+2024-02,Apex Grid,0.9906
+2024-02,Brightcell,0.9586
+2024-02,Cobalt,0.9784
+2024-02,Helio,1.1172
+2024-02,Ironwood,0.9773
+2024-02,Meridian,0.9362
+2024-02,Northwind,1.0789
+2024-02,Tallgrass,0.8729
+2024-02,Zenith,1.0586
+2024-03,Apex Grid,1.0294
+2024-03,Brightcell,1.0469
+2024-03,Cobalt,1.0298
+2024-03,Helio,1.0129
+2024-03,Ironwood,1.0895
+2024-03,Meridian,0.9264
+2024-03,Northwind,0.9594
+2024-03,Tallgrass,0.9468
+2024-03,Zenith,1.0401
+2024-04,Apex Grid,0.9707
+2024-04,Brightcell,1.0796
+2024-04,Cobalt,0.9949
+2024-04,Helio,1.1334
+2024-04,Ironwood,1.045
+2024-04,Meridian,0.9523
+2024-04,Northwind,0.9198
+2024-04,Tallgrass,0.9711
+2024-04,Zenith,1.0533
+2024-05,Apex Grid,0.9561
+2024-05,Brightcell,1.0602
+2024-05,Cobalt,0.9685
+2024-05,Helio,1.0917
+2024-05,Ironwood,0.9966
+2024-05,Meridian,1.0567
+2024-05,Northwind,0.9833
+2024-05,Tallgrass,0.9059
+2024-05,Zenith,1.0012
+2024-06,Apex Grid,1.0417
+2024-06,Brightcell,1.0924
+2024-06,Cobalt,1.024
+2024-06,Helio,1.0787
+2024-06,Ironwood,1.0283
+2024-06,Meridian,0.9474
+2024-06,Northwind,1.0376
+2024-06,Tallgrass,0.8109
+2024-06,Zenith,0.9634
+2024-07,Apex Grid,0.9798
+2024-07,Brightcell,0.947
+2024-07,Cobalt,1.1081
+2024-07,Helio,1.0916
+2024-07,Ironwood,1.0412
+2024-07,Meridian,0.9536
+2024-07,Northwind,0.9962
+2024-07,Tallgrass,0.9485
+2024-07,Zenith,0.9498
+2024-08,Apex Grid,1.0248
+2024-08,Brightcell,1.0257
+2024-08,Cobalt,0.9316
+2024-08,Helio,0.9823
+2024-08,Ironwood,1.0639
+2024-08,Meridian,0.9572
+2024-08,Northwind,1.0053
+2024-08,Tallgrass,1.0148
+2024-08,Zenith,1.0504
+2024-09,Apex Grid,0.8983
+2024-09,Brightcell,0.9857
+2024-09,Cobalt,1.0464
+2024-09,Helio,1.0738
+2024-09,Ironwood,1.0628
+2024-09,Meridian,0.9158
+2024-09,Northwind,1.029
+2024-09,Tallgrass,1.0285
+2024-09,Zenith,1.0184
+2024-10,Apex Grid,1.0771
+2024-10,Brightcell,1.0379
+2024-10,Cobalt,0.8942
+2024-10,Helio,1.1705
+2024-10,Ironwood,1.1413
+2024-10,Meridian,0.9321
+2024-10,Northwind,0.9194
+2024-10,Tallgrass,1.0351
+2024-10,Zenith,1.0378
+2024-11,Apex Grid,1.0672
+2024-11,Brightcell,1.011
+2024-11,Cobalt,1.0353
+2024-11,Helio,1.0708
+2024-11,Ironwood,0.9486
+2024-11,Meridian,0.8584
+2024-11,Northwind,1.0529
+2024-11,Tallgrass,0.9058
+2024-11,Zenith,1.052
+2024-12,Apex Grid,1.1153
+2024-12,Brightcell,1.0759
+2024-12,Cobalt,0.9407
+2024-12,Helio,1.0322
+2024-12,Ironwood,0.9953
+2024-12,Meridian,0.9728
+2024-12,Northwind,0.9539
+2024-12,Tallgrass,0.9779
+2024-12,Zenith,1.0266
+2025-01,Apex Grid,0.9739
+2025-01,Brightcell,1.051
+2025-01,Cobalt,0.9293
+2025-01,Helio,1.0739
+2025-01,Ironwood,0.9834
+2025-01,Meridian,0.9628
+2025-01,Northwind,0.9841
+2025-01,Tallgrass,1.0238
+2025-01,Zenith,1.04
+2025-02,Apex Grid,1.0099
+2025-02,Brightcell,0.9983
+2025-02,Cobalt,1.0074
+2025-02,Helio,1.0785
+2025-02,Ironwood,1.0762
+2025-02,Meridian,0.9729
+2025-02,Northwind,0.9661
+2025-02,Tallgrass,0.9198
+2025-02,Voltaic,0.9137
+2025-02,Zenith,0.99
+2025-03,Apex Grid,1.0184
+2025-03,Brightcell,1.0954
+2025-03,Cobalt,0.8807
+2025-03,Helio,1.1044
+2025-03,Ironwood,1.0231
+2025-03,Meridian,1.0063
+2025-03,Northwind,0.9696
+2025-03,Tallgrass,0.9452
+2025-03,Voltaic,0.9142
+2025-03,Zenith,1.0495
+2025-04,Apex Grid,0.9968
+2025-04,Brightcell,1.0461
+2025-04,Cobalt,0.9466
+2025-04,Helio,1.0845
+2025-04,Ironwood,1.0445
+2025-04,Meridian,0.9232
+2025-04,Northwind,0.9767
+2025-04,Tallgrass,0.9804
+2025-04,Voltaic,0.9035
+2025-04,Zenith,1.0208
+2025-05,Apex Grid,0.9976
+2025-05,Brightcell,0.9539
+2025-05,Cobalt,0.8709
+2025-05,Helio,1.1036
+2025-05,Ironwood,1.0011
+2025-05,Meridian,1.0438
+2025-05,Northwind,1.0838
+2025-05,Tallgrass,0.9373
+2025-05,Voltaic,0.891
+2025-05,Zenith,1.0375
+2025-06,Apex Grid,1.01
+2025-06,Brightcell,1.0326
+2025-06,Cobalt,0.9612
+2025-06,Helio,1.034
+2025-06,Ironwood,1.0808
+2025-06,Meridian,0.9192
+2025-06,Northwind,0.9981
+2025-06,Tallgrass,0.9512
+2025-06,Voltaic,0.862
+2025-06,Zenith,1.0472
+2025-07,Apex Grid,0.9377
+2025-07,Brightcell,1.0838
+2025-07,Cobalt,1.0234
+2025-07,Helio,1.143
+2025-07,Ironwood,1.1165
+2025-07,Meridian,0.8691
+2025-07,Northwind,1.0159
+2025-07,Tallgrass,0.9333
+2025-07,Voltaic,0.9044
+2025-07,Zenith,0.9382
+2025-08,Apex Grid,1.1082
+2025-08,Brightcell,1.0203
+2025-08,Cobalt,0.9788
+2025-08,Helio,1.1123
+2025-08,Ironwood,0.9972
+2025-08,Meridian,0.9992
+2025-08,Northwind,0.9216
+2025-08,Tallgrass,0.9555
+2025-08,Voltaic,0.8815
+2025-08,Zenith,1.0314
+2025-09,Apex Grid,1.0184
+2025-09,Brightcell,1.0651
+2025-09,Cobalt,0.9468
+2025-09,Helio,1.0834
+2025-09,Ironwood,1.1175
+2025-09,Meridian,0.9481
+2025-09,Northwind,0.9452
+2025-09,Tallgrass,0.9174
+2025-09,Voltaic,0.8767
+2025-09,Zenith,1.0974
+2025-10,Apex Grid,0.9761
+2025-10,Brightcell,0.9554
+2025-10,Cobalt,0.9366
+2025-10,Helio,1.1829
+2025-10,Ironwood,1.0532
+2025-10,Meridian,1.0014
+2025-10,Northwind,0.9832
+2025-10,Tallgrass,0.9441
+2025-10,Voltaic,0.895
+2025-10,Zenith,1.0636
+2025-11,Apex Grid,0.9835
+2025-11,Brightcell,1.0453
+2025-11,Cobalt,0.9398
+2025-11,Helio,1.0018
+2025-11,Ironwood,1.1041
+2025-11,Meridian,0.9399
+2025-11,Northwind,1.0861
+2025-11,Tallgrass,0.8966
+2025-11,Voltaic,0.8579
+2025-11,Zenith,1.064
+2025-12,Apex Grid,1.0321
+2025-12,Brightcell,1.0308
+2025-12,Cobalt,0.9757
+2025-12,Helio,1.1996
+2025-12,Ironwood,1.1399
+2025-12,Meridian,0.9111
+2025-12,Northwind,0.9475
+2025-12,Tallgrass,0.9298
+2025-12,Voltaic,0.8801
+2025-12,Zenith,0.9591
+2026-01,Apex Grid,1.0871
+2026-01,Brightcell,1.0237
+2026-01,Cobalt,0.9326
+2026-01,Helio,1.0053
+2026-01,Ironwood,1.0495
+2026-01,Meridian,0.998
+2026-01,Northwind,1.054
+2026-01,Tallgrass,0.9341
+2026-01,Voltaic,0.9023
+2026-01,Zenith,0.9287
+2026-02,Apex Grid,1.0087
+2026-02,Brightcell,1.0086
+2026-02,Cobalt,0.9322
+2026-02,Helio,1.0322
+2026-02,Ironwood,1.019
+2026-02,Meridian,0.9842
+2026-02,Northwind,1.1138
+2026-02,Tallgrass,0.916
+2026-02,Voltaic,0.8748
+2026-02,Zenith,0.9574
+2026-03,Apex Grid,1.0412
+2026-03,Brightcell,1.0
+2026-03,Cobalt,0.9516
+2026-03,Helio,1.1107
+2026-03,Ironwood,1.0965
+2026-03,Meridian,0.974
+2026-03,Northwind,0.9646
+2026-03,Tallgrass,0.879
+2026-03,Voltaic,0.9128
+2026-03,Zenith,1.0931
+2026-04,Apex Grid,1.0879
+2026-04,Brightcell,0.9885
+2026-04,Cobalt,0.984
+2026-04,Helio,1.0235
+2026-04,Ironwood,1.0829
+2026-04,Meridian,0.9948
+2026-04,Northwind,1.0229
+2026-04,Tallgrass,0.8936
+2026-04,Voltaic,0.9086
+2026-04,Zenith,0.9508
+2026-05,Apex Grid,0.9425
+2026-05,Brightcell,0.9908
+2026-05,Cobalt,0.9753
+2026-05,Helio,1.014
+2026-05,Ironwood,1.066
+2026-05,Meridian,1.0678
+2026-05,Northwind,1.0378
+2026-05,Tallgrass,0.9415
+2026-05,Voltaic,0.8711
+2026-05,Zenith,1.0566
+2026-06,Apex Grid,0.946
+2026-06,Brightcell,1.1097
+2026-06,Cobalt,0.9712
+2026-06,Helio,1.0382
+2026-06,Ironwood,1.0084
+2026-06,Meridian,1.01
+2026-06,Northwind,0.9957
+2026-06,Tallgrass,0.931
+2026-06,Voltaic,0.9037
+2026-06,Zenith,1.056
+2026-07,Apex Grid,1.0554
+2026-07,Brightcell,0.9684
+2026-07,Cobalt,0.987
+2026-07,Helio,1.0251
+2026-07,Ironwood,1.0099
+2026-07,Meridian,0.9218
+2026-07,Northwind,1.0314
+2026-07,Tallgrass,0.9824
+2026-07,Voltaic,0.8573
+2026-07,Zenith,1.1113
+2026-08,Apex Grid,1.0047
+2026-08,Brightcell,1.0561
+2026-08,Cobalt,0.9688
+2026-08,Helio,1.0646
+2026-08,Ironwood,0.9857
+2026-08,Meridian,1.0047
+2026-08,Northwind,0.9974
+2026-08,Tallgrass,0.9238
+2026-08,Voltaic,0.9097
+2026-08,Zenith,0.9871
+2026-09,Apex Grid,0.9785
+2026-09,Brightcell,1.0154
+2026-09,Cobalt,0.939
+2026-09,Helio,1.116
+2026-09,Ironwood,1.0149
+2026-09,Meridian,0.9797
+2026-09,Northwind,1.0426
+2026-09,Tallgrass,0.9593
+2026-09,Voltaic,0.8944
+2026-09,Zenith,0.9475
+2026-10,Apex Grid,1.0145
+2026-10,Brightcell,1.0447
+2026-10,Cobalt,0.9731
+2026-10,Helio,1.1486
+2026-10,Ironwood,1.0472
+2026-10,Meridian,1.0386
+2026-10,Northwind,0.9372
+2026-10,Tallgrass,0.9498
+2026-10,Voltaic,0.902
+2026-10,Zenith,0.9364
+2026-11,Apex Grid,1.031
+2026-11,Brightcell,1.0498
+2026-11,Cobalt,0.9725
+2026-11,Helio,1.0923
+2026-11,Ironwood,0.9851
+2026-11,Meridian,0.9073
+2026-11,Northwind,0.9953
+2026-11,Tallgrass,0.95
+2026-11,Voltaic,0.903
+2026-11,Zenith,1.0353
